@@ -55,8 +55,8 @@ markdown_extensions:
       toc_depth: 3
 
 # Single page site, no need for navigation menu
-# nav:
-#   - Home: index.md
+nav:
+  - Home: index.md
 
 plugins:
   - search
